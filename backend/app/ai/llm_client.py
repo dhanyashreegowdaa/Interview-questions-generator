@@ -195,6 +195,13 @@ async def generate_interview_questions(
         RuntimeError: for unexpected API errors after retry.
     """
     settings = get_settings()
+    
+    # Check for invalid API key upfront and return fallback
+    api_key = settings.openai_api_key.strip()
+    if not api_key or api_key.startswith("sk-...") or api_key.startswith("your_key"):
+        logger.warning("No valid OPENAI_API_KEY found. Returning fallback questions.")
+        return _coerce_to_model(_FALLBACK_DICT)
+    
     model = settings.openai_model.strip()
 
     # json_object mode only works reliably on these models
@@ -230,11 +237,9 @@ async def generate_interview_questions(
             return _coerce_to_model(parsed_json)
 
         except AuthenticationError:
-            # No point retrying – the key is wrong
-            raise ValueError(
-                "OpenAI authentication failed. "
-                "Please set a valid OPENAI_API_KEY in backend/.env and restart the server."
-            )
+            # Invalid key - skip to fallback
+            logger.warning("OpenAI authentication failed. Returning fallback questions.")
+            return _coerce_to_model(_FALLBACK_DICT)
 
         except RateLimitError:
             raise ValueError(

@@ -1,0 +1,66 @@
+JOHN DOE
+Senior Software Engineer
+john.doe@example.com | +1-555-0123 | linkedin.com/in/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced full-stack engineer with 5 years of expertise in building scalable web applications and leading technical teams. Proficient in Python, JavaScript, React, and cloud technologies. Proven track record of delivering high-impact projects at top tech companies.
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, TypeScript, Java, SQL
+Frontend: React, Vue.js, HTML5, CSS3, Tailwind CSS
+Backend: FastAPI, Django, Node.js, Express
+Databases: PostgreSQL, MongoDB, Redis
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | Tech Corp (2021 - Present)
+- Led development of microservices architecture serving 1M+ requests/day using Python and FastAPI
+- Reduced API response time by 40% through database optimization and caching strategies
+- Mentored 3 junior engineers and conducted code reviews for 10+ team members
+- Implemented real-time data processing pipeline using Kafka, reducing data latency from 5min to 30sec
+- Technologies: Python, FastAPI, PostgreSQL, Redis, Docker, AWS
+
+Full Stack Engineer | StartupXYZ (2019 - 2021)
+- Built customer dashboard using React and Node.js backend, improving user engagement by 35%
+- Designed and implemented role-based access control system for multi-tenant application
+- Optimized database queries reducing page load time from 3s to 800ms
+- Set up CI/CD pipeline using GitHub Actions, reducing deployment time from 30min to 5min
+- Technologies: React, Node.js, MongoDB, Docker, PostgreSQL
+
+Junior Developer | WebDesign Inc (2018 - 2019)
+- Developed responsive web applications using React and Bootstrap
+- Fixed 200+ bugs and improved application stability by 25%
+- Collaborated with design and product teams to implement new features
+- Technologies: React, JavaScript, CSS, API Integration
+
+PROJECTS
+
+E-Commerce Platform
+- Built full-stack e-commerce platform handling $5M annual revenue in first year
+- Implemented search functionality using Elasticsearch, processing 1000+ queries/sec
+- Designed distributed order processing system handling peak traffic of 500k daily orders
+- Tech Stack: Python, FastAPI, React, PostgreSQL, Redis
+
+Real-Time Chat Application
+- Developed real-time messaging platform supporting 50k concurrent users
+- Implemented WebSocket-based communication for low-latency message delivery
+- Designed scalable architecture using message queues and load balancing
+- Tech Stack: Node.js, Socket.io, MongoDB, Redis, Docker
+
+Data Analytics Dashboard
+- Created interactive analytics dashboard processing 1B+ daily events
+- Optimized data pipeline reducing processing time from 2 hours to 15 minutes
+- Tech Stack: Python, Pandas, Plotly, PostgreSQL
+
+EDUCATION
+B.S. in Computer Science
+University of Technology | Graduated 2018 | GPA: 3.8/4.0
+
+CERTIFICATIONS & ACHIEVEMENTS
+- AWS Certified Solutions Architect Associate (2021)
+- Top 1% performer in company performance reviews (2022, 2023)
+- Published article on microservices architecture (Medium, 2000+ claps)
+
+LANGUAGES
+English (Native), Spanish (Fluent), Mandarin (Basic)
